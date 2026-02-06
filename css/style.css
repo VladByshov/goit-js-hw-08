@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+img {
+    display: block;
+    width: 100%;
+    height: 200px;
+}
+.container {
+    margin: 0 auto;
+    max-width: 1128px;
+}
+.gallery {
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.gallery-item {
+    width: calc((100% - 48px) / 3);
+}
